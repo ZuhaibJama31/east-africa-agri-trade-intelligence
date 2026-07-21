@@ -1,0 +1,6 @@
+{
+  "name": "East Africa Agri Trade Intelligence",
+  "description": "Enterprise B2B trade intelligence, weather telemetry, and lead-generation platform for East African agricultural exporters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
