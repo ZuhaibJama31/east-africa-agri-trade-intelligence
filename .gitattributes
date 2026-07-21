@@ -1,0 +1,32 @@
+# Enforce consistent line endings in the repository
+# Treat all text files as text and normalize them to LF in the repo
+* text=auto eol=lf
+
+# Ensure common source file types use LF
+*.php text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.css text eol=lf
+*.scss text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.sh text eol=lf
+
+# Binary files should be left alone
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary
+*.gz binary
+
+# Keep vendor lock files as-is
+/vendor/* -text
+
+# Allow IDE/editor settings
+*.sln text eol=crlf
+*.cmd text eol=crlf
+*.bat text eol=crlf
